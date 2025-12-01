@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Nouveau Thème - Quiz Master</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-container">
+    <!-- Header -->
+    <header class="app-header">
+      <div class="header-content">
+        <a href="index.html" class="brand brand-clickable" title="Retour à l'accueil">
+          <div class="logo-icon"><i class="fas fa-book"></i></div>
+          <div>
+            <h1>Quiz Master</h1>
+            <p class="tagline">Apprendre en jouant</p>
+          </div>
+        </a>
+        <nav class="header-actions">
+          <a href="index.html" class="btn btn-secondary btn-sm">
+            <i class="fas fa-home"></i> Accueil
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="main-content">
+      <section class="form-section">
+        <div class="section-header">
+          <h2><i class="fas fa-tag"></i> Créer un nouveau thème</h2>
+          <p class="section-subtitle">Un thème est une catégorie regroupant plusieurs questions</p>
+        </div>
+
+        <form id="theme-form" class="form-card">
+          <!-- Theme Name -->
+          <div class="form-group">
+            <label for="theme-name" class="form-label">
+              <i class="fas fa-pen"></i> Nom du thème *
+            </label>
+            <input type="text" id="theme-name" class="form-control form-control-lg" placeholder="Ex: Histoire de France, Biologie Humaine..." required>
+          </div>
+
+          <!-- Theme Description (optional) -->
+          <div class="form-group">
+            <label for="theme-description" class="form-label">
+              <i class="fas fa-book-open"></i> Description (optionnel)
+            </label>
+            <textarea id="theme-description" class="form-control" rows="3" placeholder="Décrivez le contenu de ce thème..."></textarea>
+          </div>
+
+          <!-- Result Message -->
+          <div id="result" class="result-message" aria-live="polite"></div>
+
+          <!-- Form Actions -->
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary btn-lg"><i class="fas fa-check"></i> Créer le thème</button>
+            <button type="reset" class="btn btn-secondary btn-lg"><i class="fas fa-redo"></i> Réinitialiser</button>
+            <a href="index.html" class="btn btn-outline btn-lg"><i class="fas fa-times"></i> Annuler</a>
+          </div>
+        </form>
+      </section>
+
+      <!-- Quick Tips -->
+      <section class="tips-section">
+        <div class="tips-card">
+          <h3><i class="fas fa-lightbulb"></i> Conseils</h3>
+          <ul>
+            <li>Utilisez un nom clair et descriptif</li>
+            <li>Un thème peut contenir plusieurs sections</li>
+            <li>Vous pouvez ajouter des questions après création du thème</li>
+            <li>Les thèmes locaux sont stockés sur votre ordinateur</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="app-footer">
+        <p>Quiz Master © 2025 • Version 1.0</p>
+      </footer>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

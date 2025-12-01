@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Nouvelle Question - Quiz Master</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-container">
+    <!-- Header -->
+    <header class="app-header">
+      <div class="header-content">
+        <a href="index.html" class="brand brand-clickable" title="Retour à l'accueil">
+          <div class="logo-icon"><i class="fas fa-book"></i></div>
+          <div>
+            <h1>Quiz Master</h1>
+            <p class="tagline">Apprendre en jouant</p>
+          </div>
+        </a>
+        <nav class="header-actions">
+          <a href="index.html" class="btn btn-secondary btn-sm">
+            <i class="fas fa-home"></i> Accueil
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="main-content">
+      <section class="form-section">
+        <div class="section-header">
+          <h2><i class="fas fa-plus-circle"></i> Créer une nouvelle question</h2>
+          <p class="section-subtitle">Remplissez le formulaire pour ajouter une question à un thème</p>
+        </div>
+
+        <form id="add-form" class="form-card">
+          <!-- Theme Selection -->
+          <div class="form-group">
+            <label for="theme" class="form-label">
+              <i class="fas fa-tag"></i> Thème *
+            </label>
+            <select id="theme" class="form-control" required>
+              <option value="">-- Sélectionnez un thème --</option>
+            </select>
+          </div>
+
+          <!-- Section Input -->
+          <div class="form-group">
+            <label for="section" class="form-label">
+              <i class="fas fa-folder"></i> Section (optionnel)
+            </label>
+            <input type="text" id="section" class="form-control" placeholder="Ex: Biologie, Astronomie, Histoire...">
+          </div>
+
+          <!-- Question -->
+          <div class="form-group">
+            <label for="question" class="form-label">
+              <i class="fas fa-question-circle"></i> Question *
+            </label>
+            <textarea id="question" class="form-control" rows="4" placeholder="Entrez votre question..." required></textarea>
+          </div>
+
+          <!-- Answers Section -->
+          <div class="answers-section">
+            <div class="answers-header">
+              <h3><i class="fas fa-list-ul"></i> Réponses (4 options)</h3>
+              <p class="answers-hint">Sélectionnez la réponse correcte</p>
+            </div>
+
+            <div class="answers-list">
+              <div class="answer-card">
+                <div class="answer-input-group">
+                  <input type="text" class="answer form-control" data-index="0" placeholder="Réponse 1" required>
+                  <div class="answer-correct">
+                    <input type="radio" id="correct-0" name="correct" value="0" required>
+                    <label for="correct-0">Correcte</label>
+                  </div>
+                </div>
+              </div>
+
+              <div class="answer-card">
+                <div class="answer-input-group">
+                  <input type="text" class="answer form-control" data-index="1" placeholder="Réponse 2" required>
+                  <div class="answer-correct">
+                    <input type="radio" id="correct-1" name="correct" value="1">
+                    <label for="correct-1">Correcte</label>
+                  </div>
+                </div>
+              </div>
+
+              <div class="answer-card">
+                <div class="answer-input-group">
+                  <input type="text" class="answer form-control" data-index="2" placeholder="Réponse 3" required>
+                  <div class="answer-correct">
+                    <input type="radio" id="correct-2" name="correct" value="2">
+                    <label for="correct-2">Correcte</label>
+                  </div>
+                </div>
+              </div>
+
+              <div class="answer-card">
+                <div class="answer-input-group">
+                  <input type="text" class="answer form-control" data-index="3" placeholder="Réponse 4" required>
+                  <div class="answer-correct">
+                    <input type="radio" id="correct-3" name="correct" value="3">
+                    <label for="correct-3">Correcte</label>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Result Message -->
+          <div id="result" class="result-message" aria-live="polite"></div>
+
+          <!-- Form Actions -->
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary btn-lg"><i class="fas fa-check"></i> Ajouter la question</button>
+            <button type="reset" class="btn btn-secondary btn-lg"><i class="fas fa-redo"></i> Réinitialiser</button>
+            <a href="index.html" class="btn btn-outline btn-lg"><i class="fas fa-times"></i> Annuler</a>
+          </div>
+        </form>
+      </section>
+
+      <!-- Footer -->
+      <footer class="app-footer">
+        <p>Quiz Master © 2025 • Version 1.0</p>
+      </footer>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
