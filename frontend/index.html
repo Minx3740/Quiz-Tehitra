@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Quiz Master - Apprendre en jouant</title>
+<!-- Lier un fontawesome qui est dans le dossier  -->
+  <link rel="stylesheet" href="fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-container">
+    <!-- Header -->
+    <header class="app-header">
+      <div class="header-content">
+        <div class="brand">
+          <div class="logo-icon"><i class="fas fa-book"></i></div>
+          <div>
+            <h1>Quiz Master</h1>
+            <p class="tagline">Apprendre en jouant</p>
+          </div>
+        </div>
+        <nav class="header-actions">
+          <a href="add-question.html" class="btn btn-primary btn-sm">
+            <i class="fas fa-plus"></i> Nouvelle question
+          </a>
+          <a href="add-theme.html" class="btn btn-secondary btn-sm">
+            <i class="fas fa-tag"></i> Nouveau thème
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="main-content">
+      <section class="themes-section">
+        <div class="section-header">
+          <h2>Choisissez un thème</h2>
+          <p class="section-subtitle">Sélectionnez un thème pour commencer votre aventure d'apprentissage</p>
+        </div>
+
+        <div id="theme-list" class="themes-grid">
+          <!-- Thèmes chargés dynamiquement -->
+        </div>
+
+        <div id="empty-state" class="empty-state" style="display: none;">
+          <div class="empty-icon"><i class="fas fa-graduation-cap"></i></div>
+          <h3>Aucun thème trouvé</h3>
+          <p>Créez votre premier thème pour commencer</p>
+          <a href="add-theme.html" class="btn btn-primary">Créer un thème</a>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="app-footer">
+        <p>Quiz Master © 2025 • Version 1.0 • <a href="#" title="Aide">?</a></p>
+      </footer>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

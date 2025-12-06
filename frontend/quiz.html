@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Quiz - Quiz Master</title>
+  <link rel="stylesheet" href="fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-container">
+    <!-- Header -->
+    <header class="app-header">
+      <div class="header-content">
+        <a href="index.html" class="brand brand-clickable" title="Retour à l'accueil">
+          <div class="logo-icon"><i class="fas fa-book"></i></div>
+          <div>
+            <h1>Quiz Master</h1>
+            <p class="tagline">Apprendre en jouant</p>
+          </div>
+        </a>
+        <nav class="header-actions">
+          <a href="index.html" class="btn btn-secondary btn-sm">
+            <i class="fas fa-home"></i> Accueil
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="main-content">
+      <!-- Quiz Mode -->
+      <div id="quiz-mode-container" class="quiz-section">
+        <div class="quiz-container">
+        <!-- Quiz Controls -->
+        <div class="quiz-toolbar">
+          <div class="quiz-info">
+            <div class="quiz-progress">
+              <span id="question-counter">1 / 10</span>
+            </div>
+          </div>
+          <div class="section-filter">
+            <label for="section-select" class="filter-label"><i class="fas fa-folder"></i> Section:</label>
+            <select id="section-select" class="form-control" style="width: auto; min-width: 150px;">
+              <option value="mixte">Mixte</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Question Card -->
+        <div class="question-card card">
+          <div class="question-header">
+            <div class="question-content">
+              <h2 id="question-text">Chargement...</h2>
+            </div>
+            <div id="actions-menu" class="actions-menu">
+              <button id="actions-btn" class="btn-actions" title="Actions">⋮</button>
+            <div id="actions-dropdown" class="actions-dropdown hidden">
+              <button id="edit-btn" class="action-item" data-action="edit"><i class="fas fa-edit"></i> Modifier</button>
+              <button id="delete-btn" class="action-item" data-action="delete"><i class="fas fa-trash"></i> Supprimer</button>
+            </div>
+            </div>
+          </div>
+
+          <!-- Answers Form -->
+          <form id="answers-form" class="answers-form"></form>
+        </div>
+
+        <!-- Navigation Controls -->
+        <div class="quiz-controls">
+          <button id="prev-btn" class="btn btn-secondary btn-lg">
+            <i class="fas fa-arrow-left"></i> Précédent
+          </button>
+          <button id="next-btn" class="btn btn-primary btn-lg">
+            Suivant <i class="fas fa-arrow-right"></i>
+          </button>
+          <button id="submit-btn" class="btn btn-success btn-lg" style="display: none;">
+            <i class="fas fa-check"></i> Valider le quiz
+          </button>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="progress-section">
+          <div class="progress-bar">
+            <div id="progress-fill" class="progress-fill"></div>
+          </div>
+          <p class="progress-text" id="progress-text">Progression: 0%</p>
+        </div>
+        </div>
+      </div>
+
+      <!-- Results Mode -->
+      <div id="results-mode-container" class="results-section hidden">
+        <div class="quiz-container">
+        <div class="results-header">
+          <h2><i class="fas fa-trophy"></i> Résultats de votre Quiz</h2>
+        </div>
+
+        <!-- Score Summary -->
+        <div id="results-content" class="results-content">
+          <!-- Résultats chargés dynamiquement -->
+        </div>
+
+        <!-- Results Actions -->
+        <div class="results-actions">
+          <button id="restart-btn" class="btn btn-primary btn-lg">
+            <i class="fas fa-redo"></i> Recommencer le quiz
+          </button>
+          <a href="index.html" class="btn btn-secondary btn-lg">
+            <i class="fas fa-home"></i> Retour à l'accueil
+          </a>
+        </div>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <footer class="app-footer">
+        <p>Quiz Master © 2025 • Version 1.0</p>
+      </footer>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
